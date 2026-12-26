@@ -327,6 +327,61 @@
     }
   
 
+    /* User-provided brand and software logos (assets live beside index.html) */
+    .brand-logo {
+      display: block; width: 44px; height: 44px; flex: 0 0 44px;
+      object-fit: contain; padding: 3px; border-radius: 12px;
+      background: #fff; border: 1px solid rgba(31,38,62,.08);
+      box-shadow: 0 7px 18px rgba(37,43,80,.10);
+    }
+    .skill-icon.skill-logo {
+      width: 54px; height: 54px; padding: 6px;
+      background: #fff; border: 1px solid #e9eaf2;
+      box-shadow: 0 7px 18px rgba(37,43,80,.07);
+    }
+    .skill-icon.skill-logo img {
+      display: block; width: 100%; height: 100%; object-fit: contain;
+    }
+    .affiliation-strip {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px;
+      margin-top: 24px; padding: 16px 18px;
+      border: 1px solid var(--line); border-radius: 18px;
+      background: rgba(255,255,255,.86);
+      box-shadow: 0 10px 26px rgba(37,43,80,.04);
+    }
+    .affiliation-heading {
+      width: 100%; color: #7b8295; font-size: .65rem;
+      font-weight: 850; letter-spacing: .15em; text-transform: uppercase;
+    }
+    .affiliation-item {
+      display: flex; align-items: center; gap: 11px; min-width: 0;
+      color: #30364c; font-size: .77rem; font-weight: 850;
+      letter-spacing: .015em;
+    }
+    .affiliation-item img {
+      display: block; width: auto; max-width: 112px; height: 48px;
+      object-fit: contain; padding: 3px; border-radius: 8px;
+      background: #fff;
+    }
+    .affiliation-divider { width: 1px; height: 38px; background: var(--line); }
+    .experience-brand img {
+      display: block; width: min(78%, 260px); max-height: 135px;
+      object-fit: contain; padding: 13px; border-radius: 16px;
+      background: #fff; box-shadow: 0 12px 30px rgba(22,25,52,.13);
+    }
+    .footer-brand-logo {
+      display: inline-block; width: 32px; height: 32px;
+      margin-right: 9px; vertical-align: middle;
+      object-fit: contain; padding: 2px; border-radius: 8px;
+      background: #fff; border: 1px solid var(--line);
+    }
+    @media (max-width: 680px) {
+      .affiliation-strip { gap: 12px; }
+      .affiliation-item { flex: 1 1 100%; }
+      .affiliation-divider { display: none; }
+      .affiliation-item img { max-width: 96px; }
+    }
+
     /* =========================================================
        LIGHT EDITORIAL THEME — high-contrast, bright first impression
        ========================================================= */
@@ -474,12 +529,13 @@
       .portrait-frame { border-width: 6px; }
     }
 </style>
+<!-- Logo and software image assets are referenced by relative filenames in this same folder. -->
 </head>
 <body>
 <header class="site-header">
 <div class="container nav">
 <a aria-label="Hoàng Minh Long - Trang chủ" class="brand" href="#home">
-<span class="brand-mark">HML</span>
+<img class="brand-logo" src="./LogoML.jpg" alt="Logo cá nhân Hoàng Minh Long" />
 <span>HOÀNG MINH LONG<span class="accent-text">.</span></span>
 </a>
 <button aria-expanded="false" aria-label="Mở menu" class="menu-toggle" id="menuToggle">☰</button>
@@ -541,6 +597,18 @@
 <div class="detail"><small>Chuyên ngành</small><strong>Truyền thông đa phương tiện</strong></div>
 <div class="detail"><small>Vai trò quan tâm</small><strong>Video Editor / Videographer</strong></div>
 </div>
+<div class="affiliation-strip" aria-label="Đơn vị đào tạo">
+  <div class="affiliation-heading">Đơn vị học tập</div>
+  <div class="affiliation-item">
+    <img src="./Logo%20HUTECH%20-%20RGB.png" alt="Logo Trường Đại học HUTECH" loading="lazy" />
+    <span>TRƯỜNG ĐẠI HỌC HUTECH</span>
+  </div>
+  <span class="affiliation-divider" aria-hidden="true"></span>
+  <div class="affiliation-item">
+    <img src="./TTTK-logo%20VN%20color.png" alt="Logo Khoa TTTK" loading="lazy" />
+    <span>KHOA TTTK</span>
+  </div>
+</div>
 </div>
 </div>
 </section>
@@ -553,25 +621,25 @@
 </div>
 <div class="skills-grid">
 <article class="skill-card reveal">
-<div class="skill-icon">Pr</div>
+<div class="skill-icon skill-logo"><img src="./Premiere.webp" alt="Adobe Premiere Pro" loading="lazy" /></div>
 <h3>Adobe Premiere Pro</h3>
 <p>Công cụ mình tập trung sử dụng để cắt ghép, sắp xếp nhịp dựng và hoàn thiện video.</p>
 <span class="skill-level">Công cụ sử dụng chính</span>
 </article>
 <article class="skill-card reveal">
-<div class="skill-icon">Ae</div>
+<div class="skill-icon skill-logo"><img src="./After%20Effect.webp" alt="Adobe After Effects" loading="lazy" /></div>
 <h3>Adobe After Effects</h3>
 <p>Sử dụng ở mức làm quen với hiệu ứng hình ảnh, keyframe và motion graphics cơ bản.</p>
 <span class="skill-level">Đang trau dồi</span>
 </article>
 <article class="skill-card reveal">
-<div class="skill-icon">Cc</div>
+<div class="skill-icon skill-logo"><img src="./Capcut.png" alt="CapCut" loading="lazy" /></div>
 <h3>CapCut</h3>
 <p>Hỗ trợ dựng video ngắn, thêm phụ đề và hiệu ứng cho nội dung mạng xã hội.</p>
 <span class="skill-level">Đang sử dụng</span>
 </article>
 <article class="skill-card reveal">
-<div class="skill-icon">Canva</div>
+<div class="skill-icon skill-logo"><img src="./Canva.png" alt="Canva" loading="lazy" /></div>
 <h3>Canva</h3>
 <p>Thiết kế ấn phẩm cơ bản, hình ảnh truyền thông và bố cục nội dung trực quan.</p>
 <span class="skill-level">Đang sử dụng</span>
@@ -794,7 +862,7 @@
 <p>Một trải nghiệm hợp tác thương hiệu nổi bật, nơi mình đảm nhận đồng thời vai trò đạo diễn và dựng phim cho sản phẩm TVC.</p>
 </div>
 <article class="experience-card reveal">
-<div class="experience-brand"><strong>FIGHT<span class="accent-text">100</span></strong></div>
+<div class="experience-brand"><img src="./Fight100.png" alt="Logo thương hiệu Fight100" loading="lazy" /></div>
 <div class="experience-copy">
 <div class="project-category">TVC · Brand collaboration</div>
 <h3>Fight100 – Brand TVC</h3>
@@ -839,7 +907,7 @@
 </main>
 <footer>
 <div class="container footer-inner">
-<span>© <span id="year"></span> Hoàng Minh Long. All rights reserved.</span>
+<span><img class="footer-brand-logo" src="./LogoML.jpg" alt="" loading="lazy" />© <span id="year"></span> Hoàng Minh Long. All rights reserved.</span>
 <span>Designed with focus on visual storytelling.</span>
 </div>
 </footer>
