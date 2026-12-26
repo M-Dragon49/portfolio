@@ -1,13 +1,11 @@
 <!DOCTYPE html>
-<!DOCTYPE html>
-
 <html lang="vi">
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="#f6f7fb" name="theme-color"/>
+<meta content="#100f1a" name="theme-color"/>
 <meta content="Portfolio Hoàng Minh Long — Video Editor, Director và sinh viên Truyền thông đa phương tiện tại HUTECH. 16 dự án video được sắp xếp theo từng giai đoạn." name="description"/>
-<title>Hoàng Minh Long — Video Editor Portfolio</title>
+<title>Hoàng Minh Long — Creative Portfolio | Video Editor &amp; Director</title>
 <style>
     :root {
       --bg: #10131c;
@@ -530,12 +528,195 @@
     }
 </style>
 <!-- Logo and software image assets are referenced by relative filenames in this same folder. -->
-</head>
+<link href="./LogoML.jpg?v=4" rel="icon" type="image/jpeg"/><link href="./LogoML.jpg?v=4" rel="shortcut icon" type="image/jpeg"/><link href="./LogoML.jpg?v=4" rel="apple-touch-icon"/><style>
+/* =========================================================
+   HOANG MINH LONG — CINEMATIC PLUM / GRAPHITE THEME
+   ========================================================= */
+:root {
+  --bg: #100f1a;
+  --bg-soft: #191725;
+  --panel: #1c1a29;
+  --panel-strong: #252238;
+  --line: rgba(220, 211, 255, .14);
+  --text: #f5f1fb;
+  --muted: #b3adbf;
+  --accent: #ff795f;
+  --accent-2: #b8a4ff;
+  --radius: 22px;
+  --max-width: 1180px;
+}
+html { color-scheme: dark; scroll-behavior: smooth; scroll-padding-top: 92px; }
+body {
+  position: relative;
+  color: var(--text);
+  background:
+    radial-gradient(ellipse at 8% 4%, rgba(184,164,255,.13), transparent 34rem),
+    radial-gradient(ellipse at 92% 24%, rgba(255,121,95,.10), transparent 31rem),
+    radial-gradient(ellipse at 50% 82%, rgba(76,116,166,.08), transparent 35rem),
+    var(--bg);
+}
+body::before {
+  content: ""; position: fixed; inset: -20%; z-index: -1; pointer-events: none;
+  background: radial-gradient(circle at 25% 35%, rgba(255,121,95,.07), transparent 24%), radial-gradient(circle at 72% 60%, rgba(184,164,255,.08), transparent 25%);
+  filter: blur(34px); animation: ambientDrift 22s ease-in-out infinite alternate;
+}
+.site-header { background: rgba(16,15,26,.82); border-bottom: 1px solid rgba(220,211,255,.1); box-shadow: 0 10px 35px rgba(0,0,0,.2); }
+.nav-links { color: #b7b1c5; }
+.nav-links a:hover, .nav-links a.active { color: var(--accent); }
+.nav-cta { color: var(--text) !important; background: rgba(255,255,255,.045); border-color: var(--line); }
+.menu-toggle { color: var(--text); background: var(--panel); border-color: var(--line); }
+.brand { color: var(--text); }
+.brand-logo { background: #fff; border-color: rgba(255,255,255,.18); box-shadow: 0 8px 24px rgba(0,0,0,.28); transition: transform .35s ease, box-shadow .35s ease; }
+.brand:hover .brand-logo { transform: rotate(-6deg) scale(1.06); box-shadow: 0 0 0 5px rgba(255,121,95,.12), 0 12px 30px rgba(0,0,0,.35); }
+.eyebrow { color: var(--accent-2); }
+.accent-text, .hero h1 span { color: var(--accent); }
+.availability { color: #d7d1e2; background: rgba(255,255,255,.045); border-color: var(--line); }
+.availability-dot { background: #ff987c; box-shadow: 0 0 0 5px rgba(255,121,95,.12); animation: pulseDot 2.1s ease-in-out infinite; }
+.hero-subtitle, .about-copy p, .section-heading p, .skill-card p, .workflow-item p, .experience-copy p, .contact-card p { color: var(--muted); }
+.btn-primary { color: #21131a; background: linear-gradient(115deg, #ff8b70, #ffb17b); box-shadow: 0 12px 28px rgba(255,121,95,.17); }
+.btn-primary:hover { background: linear-gradient(115deg, #ffa087, #ffc18e); }
+.btn-secondary { color: var(--text); border-color: var(--line); background: rgba(255,255,255,.045); }
+.btn-secondary:hover { border-color: rgba(184,164,255,.5); background: rgba(184,164,255,.08); }
+.hero-meta { color: var(--muted); }
+.hero-meta strong { color: var(--text); }
+.visual-glow { background: rgba(255,121,95,.15); }
+.portrait-frame { border-color: rgba(255,255,255,.14); box-shadow: 0 28px 85px rgba(0,0,0,.43), 0 0 0 1px rgba(184,164,255,.10); animation: portraitFloat 7.5s ease-in-out infinite; }
+.portrait-frame::after { background: linear-gradient(180deg, transparent 8%, rgba(13,11,22,.86) 100%); }
+.float-tag { color: var(--text); background: rgba(35,31,51,.93); border-color: rgba(220,211,255,.18); box-shadow: 0 12px 35px rgba(0,0,0,.36); }
+.float-tag.one { color: var(--accent); }
+.float-tag.two { color: var(--accent-2); }
+.about-note, .detail, .skill-card { color: var(--text); background: linear-gradient(145deg, rgba(37,34,55,.92), rgba(25,23,38,.95)); border-color: var(--line); box-shadow: 0 14px 34px rgba(0,0,0,.17); }
+.about-note .big-number { color: var(--accent); }
+.detail small { color: #a9a3b7; }
+.detail strong { color: var(--text); }
+.detail-school { display: flex; align-items: center; gap: 10px; min-height: 42px; }
+.detail-school img { width: auto; max-width: 76px; height: 34px; object-fit: contain; padding: 3px 6px; border-radius: 8px; background: #fff; }
+.detail-school strong { font-size: .88rem; }
+.skills-section { background: linear-gradient(180deg, transparent, rgba(184,164,255,.045), transparent); }
+.skill-card:hover { border-color: rgba(255,121,95,.38); box-shadow: 0 18px 42px rgba(0,0,0,.26); }
+.skill-icon { color: var(--accent); background: rgba(255,121,95,.11); }
+.skill-level { color: #90d9be; }
+.skill-icon.skill-logo { background: #fff; border-color: rgba(255,255,255,.18); }
+.work-hint, .project-count { color: var(--muted); }
+.project-count strong { color: var(--accent); }
+.project-card { background: linear-gradient(150deg, rgba(35,32,52,.96), rgba(25,23,38,.98)); border-color: var(--line); box-shadow: 0 12px 32px rgba(0,0,0,.18); }
+.project-card:hover { border-color: rgba(255,121,95,.36); box-shadow: 0 20px 45px rgba(0,0,0,.3); }
+.project-content h3 { color: var(--text); }
+.project-content p { color: var(--muted); }
+.project-category { color: var(--accent-2); }
+.project-role { color: #9bd8c5; }
+.project-link { color: var(--accent); }
+.project-link span { color: var(--accent-2); }
+.project-player { background: #090811; border-bottom-color: var(--line); }
+.player-badge { color: #fff; background: rgba(15,12,23,.82); border-color: rgba(255,255,255,.2); }
+.project-note { color: #c0bacb; background: rgba(255,255,255,.035); border-color: rgba(255,121,95,.28); }
+.project-note strong { color: var(--accent); }
+.phase-number { background: var(--accent); box-shadow: 0 9px 24px rgba(255,121,95,.2); }
+.phase-heading h3 { color: var(--text); }
+.phase-heading p { color: var(--muted); }
+.phase-count { color: #c9c2d3; background: rgba(255,255,255,.045); border-color: var(--line); }
+.workflow-item { border-top-color: var(--line); }
+.workflow-item::before { color: var(--accent); }
+.contact-card { border-color: rgba(184,164,255,.22); background: linear-gradient(120deg, rgba(184,164,255,.11), rgba(30,27,45,.95) 52%, rgba(255,121,95,.10)); box-shadow: 0 20px 54px rgba(0,0,0,.23); }
+.contact-card::after { border-color: rgba(184,164,255,.2); box-shadow: 0 0 0 25px rgba(184,164,255,.025), 0 0 0 50px rgba(255,121,95,.025); }
+.contact-line { color: var(--text); background: rgba(255,255,255,.045); border-color: var(--line); box-shadow: 0 8px 24px rgba(0,0,0,.15); transition: transform .25s ease, border-color .25s ease, background .25s ease; }
+.contact-line:hover { transform: translateX(4px); border-color: rgba(255,121,95,.4); background: rgba(255,255,255,.075); }
+.contact-line small { color: var(--muted); }
+.contact-line strong { color: var(--text); }
+footer { color: #928b9f; }
+.footer-inner { border-top-color: var(--line); }
+.footer-brand-logo { background: #fff; border-color: rgba(255,255,255,.18); }
+a:focus-visible, button:focus-visible { outline-color: var(--accent-2); }
+
+/* FIGHT100 PLAYABLE FEATURE — above the rest of the portfolio */
+.fight100-section { padding: 54px 0 82px; }
+.fight100-kicker { display: flex; justify-content: space-between; align-items: center; gap: 18px; margin-bottom: 18px; }
+.fight100-index { color: #958da8; font-size: .7rem; font-weight: 850; letter-spacing: .16em; }
+.fight100-feature { display: grid; grid-template-columns: 1.14fr .86fr; overflow: hidden; border: 1px solid rgba(255,121,95,.25); border-radius: 28px; background: linear-gradient(135deg, rgba(39,34,56,.98), rgba(24,21,37,.98)); box-shadow: 0 26px 68px rgba(0,0,0,.28), 0 0 70px rgba(255,121,95,.055); }
+.fight100-media { position: relative; min-width: 0; aspect-ratio: 16 / 9; align-self: center; background: #05040a; }
+.fight100-media iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.fight100-player-label { position: absolute; top: 14px; left: 15px; z-index: 2; padding: 7px 10px; border: 1px solid rgba(255,255,255,.2); border-radius: 9px; background: rgba(10,8,17,.75); color: white; font-size: .65rem; font-weight: 850; letter-spacing: .13em; pointer-events: none; }
+.fight100-copy { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: clamp(25px, 4vw, 48px); }
+.fight100-logo-wrap { display: inline-flex; align-items: center; justify-content: center; min-width: 132px; min-height: 54px; margin-bottom: 22px; padding: 7px 13px; border: 1px solid rgba(255,255,255,.15); border-radius: 13px; background: #fff; }
+.fight100-logo-wrap img { display: block; max-width: 150px; max-height: 48px; object-fit: contain; }
+.fight100-copy h2 { margin: 10px 0 13px; font-size: clamp(2rem, 3.5vw, 3.3rem); line-height: 1.02; letter-spacing: -.06em; }
+.fight100-copy p { margin: 0; max-width: 460px; color: var(--muted); font-size: .93rem; }
+.experience-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+.experience-tags span { padding: 7px 11px; border: 1px solid rgba(184,164,255,.22); border-radius: 999px; color: #d8cffd; background: rgba(184,164,255,.07); font-size: .72rem; font-weight: 750; }
+.fight100-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 24px; }
+.fight100-hint { color: #9f98ad; font-size: .72rem; }
+
+/* SELECTED WORKS SPOTLIGHT */
+.featured-intro { display: flex; justify-content: space-between; align-items: end; gap: 20px; margin: 8px 0 18px; }
+.featured-intro h3 { margin: 7px 0 0; font-size: clamp(1.55rem, 2.8vw, 2.1rem); letter-spacing: -.05em; }
+.featured-intro p { max-width: 465px; margin: 0 0 3px; color: var(--muted); font-size: .84rem; }
+.featured-work-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: stretch; gap: 17px; margin-bottom: 58px; }
+.featured-work-card { min-width: 0; overflow: hidden; border: 1px solid rgba(184,164,255,.16); border-radius: 21px; background: linear-gradient(155deg, rgba(37,33,55,.98), rgba(24,22,37,.98)); box-shadow: 0 14px 36px rgba(0,0,0,.2); transition: transform .32s ease, border-color .32s ease, box-shadow .32s ease; }
+.featured-work-card:hover { transform: translateY(-7px); border-color: rgba(255,121,95,.42); box-shadow: 0 24px 48px rgba(0,0,0,.32), 0 0 35px rgba(255,121,95,.06); }
+.featured-project-player, .featured-fight100-poster { position: relative; display: flex; align-items: center; justify-content: center; overflow: hidden; aspect-ratio: 16 / 9; background: #090811; }
+.featured-project-player iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.featured-card-index { position: absolute; top: 12px; left: 13px; z-index: 2; padding: 6px 9px; border: 1px solid rgba(255,255,255,.17); border-radius: 8px; color: white; background: rgba(10,8,17,.76); font-size: .6rem; font-weight: 850; letter-spacing: .12em; pointer-events: none; }
+.featured-fight100-poster { flex-direction: column; gap: 15px; background: radial-gradient(circle at 50% 45%, rgba(255,121,95,.19), transparent 43%), linear-gradient(135deg, #292039, #11101b); }
+.featured-fight100-poster::after { content: ""; position: absolute; inset: 15px; border: 1px solid rgba(255,255,255,.10); border-radius: 14px; pointer-events: none; }
+.featured-fight100-poster img { position: relative; z-index: 1; max-width: 54%; max-height: 75px; object-fit: contain; padding: 8px; border-radius: 10px; background: #fff; }
+.featured-play { position: relative; z-index: 1; display: inline-flex; align-items: center; gap: 9px; padding: 8px 14px; border: 1px solid rgba(255,255,255,.25); border-radius: 999px; color: #fff; background: rgba(255,121,95,.18); font-size: .76rem; font-weight: 850; transition: background .2s ease, transform .2s ease; }
+.featured-fight100-poster:hover .featured-play { background: rgba(255,121,95,.34); transform: scale(1.04); }
+.featured-work-copy { padding: 19px 20px 21px; }
+.featured-work-copy h3 { margin: 8px 0; color: var(--text); font-size: 1.12rem; line-height: 1.2; letter-spacing: -.035em; }
+.featured-work-copy p { min-height: 55px; margin: 0; color: var(--muted); font-size: .79rem; }
+.featured-work-copy .project-role { margin-top: 12px; }
+.featured-text-link { display: inline-flex; align-items: center; gap: 7px; margin-top: 15px; color: var(--accent); font-size: .76rem; font-weight: 850; }
+.featured-text-link span { color: var(--accent-2); }
+.project-featured-reference { min-height: 0; aspect-ratio: 16 / 9; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 9px; padding: 22px; border-bottom: 1px solid var(--line); background: radial-gradient(circle at 80% 15%, rgba(184,164,255,.14), transparent 40%), linear-gradient(135deg, #262139, #171522); transition: background .25s ease; }
+.project-featured-reference:hover { background: radial-gradient(circle at 80% 15%, rgba(255,121,95,.18), transparent 40%), linear-gradient(135deg, #302741, #171522); }
+.reference-kicker { color: var(--accent); font-size: .64rem; font-weight: 900; letter-spacing: .14em; }
+.project-featured-reference strong { max-width: 320px; color: var(--text); font-size: .92rem; line-height: 1.35; }
+.reference-action { color: var(--accent-2); font-size: .72rem; font-weight: 800; }
+
+/* Motion: restrained, with reduced-motion support below. */
+@keyframes ambientDrift { from { transform: translate3d(-1.5%, -1%, 0) scale(1); } to { transform: translate3d(1.5%, 1.5%, 0) scale(1.06); } }
+@keyframes portraitFloat { 0%,100% { transform: rotate(2deg) translateY(0); } 50% { transform: rotate(1deg) translateY(-9px); } }
+@keyframes pulseDot { 0%,100% { box-shadow: 0 0 0 4px rgba(255,121,95,.10); } 50% { box-shadow: 0 0 0 8px rgba(255,121,95,.025); } }
+.reveal { transition: opacity .75s cubic-bezier(.2,.7,.2,1), transform .75s cubic-bezier(.2,.7,.2,1); }
+.featured-work-card:nth-child(1) { transition-delay: .02s; }
+.featured-work-card:nth-child(2) { transition-delay: .12s; }
+.featured-work-card:nth-child(3) { transition-delay: .22s; }
+
+@media (max-width: 960px) {
+  .fight100-feature { grid-template-columns: 1fr; }
+  .fight100-media { width: 100%; }
+  .fight100-copy { padding: 28px; }
+  .featured-work-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .featured-fight100 { grid-column: 1 / -1; display: grid; grid-template-columns: .95fr 1.05fr; align-items: center; }
+  .featured-fight100-poster { height: 100%; min-height: 230px; aspect-ratio: auto; }
+}
+@media (max-width: 680px) {
+  .fight100-section { padding: 36px 0 60px; }
+  .fight100-kicker { align-items: flex-start; }
+  .fight100-index { text-align: right; }
+  .fight100-feature { border-radius: 20px; }
+  .fight100-copy { padding: 22px; }
+  .fight100-copy h2 { font-size: 2.35rem; }
+  .fight100-actions { align-items: flex-start; flex-direction: column; }
+  .featured-intro { display: block; }
+  .featured-intro p { margin-top: 10px; }
+  .featured-work-grid { grid-template-columns: 1fr; gap: 14px; margin-bottom: 44px; }
+  .featured-fight100 { display: block; grid-column: auto; }
+  .featured-fight100-poster { min-height: 190px; aspect-ratio: 16 / 9; }
+  .featured-work-copy p { min-height: 0; }
+  .detail-school img { max-width: 64px; height: 30px; }
+  .contact-actions { gap: 10px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+  .reveal { opacity: 1; transform: none; }
+}
+</style></head>
 <body>
 <header class="site-header">
 <div class="container nav">
 <a aria-label="Hoàng Minh Long - Trang chủ" class="brand" href="#home">
-<img class="brand-logo" src="./LogoML.jpg" alt="Logo cá nhân Hoàng Minh Long" />
+<img alt="Logo cá nhân Hoàng Minh Long" class="brand-logo" src="./LogoML.jpg" title="Hoàng Minh Long"/>
 <span>HOÀNG MINH LONG<span class="accent-text">.</span></span>
 </a>
 <button aria-expanded="false" aria-label="Mở menu" class="menu-toggle" id="menuToggle">☰</button>
@@ -577,6 +758,30 @@
 </div>
 </div>
 </div>
+</section><section aria-labelledby="fight100-heading" class="section fight100-section" id="experience">
+<div class="container">
+<div class="fight100-kicker reveal">
+<span class="eyebrow">Featured brand collaboration</span>
+<span class="fight100-index">01 / BRAND TVC</span>
+</div>
+<article class="fight100-feature reveal">
+<div class="fight100-media" id="fight100-preview">
+<iframe allow="autoplay; fullscreen; picture-in-picture" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://drive.google.com/file/d/1D-TI8I7R7-wcLbc4G-EWcqAHGVD9EK50/preview" title="Fight100 Brand TVC — Director and Editor"></iframe>
+<span class="fight100-player-label">FIGHT100 · BRAND TVC</span>
+</div>
+<div class="fight100-copy">
+<div class="fight100-logo-wrap"><img alt="Logo thương hiệu Fight100" loading="lazy" src="./Fight100.png"/></div>
+<span class="project-category">Brand TVC · Featured project</span>
+<h2 id="fight100-heading">Fight100<span class="accent-text">.</span><br/>Director &amp; Editor.</h2>
+<p>Trong dự án TVC hợp tác cùng thương hiệu Fight100, mình đảm nhận hai vai trò Director và Editor — tham gia định hình cách kể chuyện bằng hình ảnh và hoàn thiện sản phẩm hậu kỳ.</p>
+<div class="experience-tags"><span>Director</span><span>Editor</span><span>Brand collaboration</span></div>
+<div class="fight100-actions">
+<a class="btn btn-primary" href="https://drive.google.com/file/d/1D-TI8I7R7-wcLbc4G-EWcqAHGVD9EK50/view?usp=drive_link" rel="noopener noreferrer" target="_blank">Mở video trên Drive ↗</a>
+<span class="fight100-hint">Có thể nhấn Play ngay trong khung video.</span>
+</div>
+</div>
+</article>
+</div>
 </section>
 <section class="section" id="about">
 <div class="container about-grid">
@@ -593,22 +798,11 @@
 <p>Mình mong muốn tiếp tục phát triển kỹ năng dựng phim, tư duy kể chuyện bằng hình ảnh và được tham gia nhiều hơn vào các dự án truyền thông thực tế.</p>
 <div class="detail-list">
 <div class="detail"><small>Họ và tên</small><strong>Hoàng Minh Long</strong></div>
-<div class="detail"><small>Trường</small><strong>Đại học HUTECH</strong></div>
-<div class="detail"><small>Chuyên ngành</small><strong>Truyền thông đa phương tiện</strong></div>
+<div class="detail"><small>Trường</small><div class="detail-school"><img alt="Logo Trường Đại học HUTECH" loading="lazy" src="./Logo%20HUTECH%20-%20RGB.png"/><strong>Đại học HUTECH</strong></div></div>
+<div class="detail"><small>Chuyên ngành</small><strong>Truyền thông đa phương tiện · Khoa TTTK</strong></div>
 <div class="detail"><small>Vai trò quan tâm</small><strong>Video Editor / Videographer</strong></div>
 </div>
-<div class="affiliation-strip" aria-label="Đơn vị đào tạo">
-  <div class="affiliation-heading">Đơn vị học tập</div>
-  <div class="affiliation-item">
-    <img src="./Logo%20HUTECH%20-%20RGB.png" alt="Logo Trường Đại học HUTECH" loading="lazy" />
-    <span>TRƯỜNG ĐẠI HỌC HUTECH</span>
-  </div>
-  <span class="affiliation-divider" aria-hidden="true"></span>
-  <div class="affiliation-item">
-    <img src="./TTTK-logo%20VN%20color.png" alt="Logo Khoa TTTK" loading="lazy" />
-    <span>KHOA TTTK</span>
-  </div>
-</div>
+
 </div>
 </div>
 </section>
@@ -621,25 +815,25 @@
 </div>
 <div class="skills-grid">
 <article class="skill-card reveal">
-<div class="skill-icon skill-logo"><img src="./Premiere.webp" alt="Adobe Premiere Pro" loading="lazy" /></div>
+<div class="skill-icon skill-logo"><img alt="Adobe Premiere Pro" loading="lazy" src="./Premiere.webp"/></div>
 <h3>Adobe Premiere Pro</h3>
 <p>Công cụ mình tập trung sử dụng để cắt ghép, sắp xếp nhịp dựng và hoàn thiện video.</p>
 <span class="skill-level">Công cụ sử dụng chính</span>
 </article>
 <article class="skill-card reveal">
-<div class="skill-icon skill-logo"><img src="./After%20Effect.webp" alt="Adobe After Effects" loading="lazy" /></div>
+<div class="skill-icon skill-logo"><img alt="Adobe After Effects" loading="lazy" src="./After%20Effect.webp"/></div>
 <h3>Adobe After Effects</h3>
 <p>Sử dụng ở mức làm quen với hiệu ứng hình ảnh, keyframe và motion graphics cơ bản.</p>
 <span class="skill-level">Đang trau dồi</span>
 </article>
 <article class="skill-card reveal">
-<div class="skill-icon skill-logo"><img src="./Capcut.png" alt="CapCut" loading="lazy" /></div>
+<div class="skill-icon skill-logo"><img alt="CapCut" loading="lazy" src="./Capcut.png"/></div>
 <h3>CapCut</h3>
 <p>Hỗ trợ dựng video ngắn, thêm phụ đề và hiệu ứng cho nội dung mạng xã hội.</p>
 <span class="skill-level">Đang sử dụng</span>
 </article>
 <article class="skill-card reveal">
-<div class="skill-icon skill-logo"><img src="./Canva.png" alt="Canva" loading="lazy" /></div>
+<div class="skill-icon skill-logo"><img alt="Canva" loading="lazy" src="./Canva.png"/></div>
 <h3>Canva</h3>
 <p>Thiết kế ấn phẩm cơ bản, hình ảnh truyền thông và bố cục nội dung trực quan.</p>
 <span class="skill-level">Đang sử dụng</span>
@@ -658,6 +852,51 @@
 </div>
 <p class="work-hint">Bấm Play ngay trên từng khung video để xem trực tiếp tại portfolio. Bạn cũng có thể mở Google Drive nếu muốn xem ở chế độ riêng.</p>
 </div>
+<div class="featured-intro reveal">
+<div><span class="eyebrow">Editor’s picks</span><h3>Những sản phẩm <span class="accent-text">nổi bật.</span></h3></div>
+<p>Ba dự án mình muốn nhà tuyển dụng xem đầu tiên — một TVC thương hiệu và hai sản phẩm cộng tác cùng team sinh viên.</p>
+</div>
+<div class="featured-work-grid">
+<article class="featured-work-card featured-fight100 reveal" id="featured-fight100">
+<div class="featured-project-player">
+<iframe allow="autoplay; fullscreen; picture-in-picture" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://drive.google.com/file/d/1D-TI8I7R7-wcLbc4G-EWcqAHGVD9EK50/preview" title="Fight100 Brand TVC — Director and Editor"></iframe>
+<span class="featured-card-index">01 / BRAND TVC</span>
+</div>
+<div class="featured-work-copy">
+<span class="project-category">Brand collaboration · Director / Editor</span>
+<h3>Fight100 — Brand TVC</h3>
+<p>Đảm nhận hai vai trò Director và Editor trong sản phẩm TVC hợp tác cùng thương hiệu Fight100.</p>
+<span class="featured-text-link">▶ Phát trực tiếp tại đây</span>
+</div>
+</article>
+<article class="featured-work-card reveal" id="featured-project-15">
+<div class="featured-project-player">
+<iframe allow="autoplay; fullscreen; picture-in-picture" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://drive.google.com/file/d/19Zutlfntu8kIJ2PAkVwCydG3Nhjhe5lx/preview" title="Dự án cộng tác cùng nhóm sinh viên"></iframe>
+<span class="featured-card-index">02 / STUDENT COLLAB</span>
+</div>
+<div class="featured-work-copy">
+<span class="project-category">Dự án cộng tác · Sinh viên</span>
+<h3>Dự án cộng tác cùng nhóm sinh viên</h3>
+<p>Sản phẩm được thực hiện khi mình cộng tác với một nhóm sinh viên trong dự án của nhóm.</p>
+<div class="project-role">Editor</div>
+<a class="featured-text-link" href="https://drive.google.com/file/d/19Zutlfntu8kIJ2PAkVwCydG3Nhjhe5lx/view?usp=drive_link" rel="noopener noreferrer" target="_blank">Mở trên Google Drive <span>↗</span></a>
+</div>
+</article>
+<article class="featured-work-card reveal" id="featured-project-06">
+<div class="featured-project-player">
+<iframe allow="autoplay; fullscreen; picture-in-picture" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://drive.google.com/file/d/1QZztrZF4w5YinMs_k8STISezTX1uTwbA/preview" title="Dự án sinh viên – Dựng phim theo booking"></iframe>
+<span class="featured-card-index">03 / STUDENT COLLAB</span>
+</div>
+<div class="featured-work-copy">
+<span class="project-category">Dự án cộng tác · Editing</span>
+<h3>Dự án sinh viên – Dựng phim theo booking</h3>
+<p>Sản phẩm thuộc một dự án sinh viên, trong đó mình được mời/book để đảm nhận phần dựng phim.</p>
+<div class="project-role">Editor</div>
+<a class="featured-text-link" href="https://drive.google.com/file/d/1QZztrZF4w5YinMs_k8STISezTX1uTwbA/view?usp=drive_link" rel="noopener noreferrer" target="_blank">Mở trên Google Drive <span>↗</span></a>
+</div>
+</article>
+</div>
+
 <div class="project-phases"><section class="project-phase" id="phase-01"><div class="phase-heading"><span class="phase-number">01</span><div><div class="phase-label" style="color:var(--accent);font-size:.68rem;font-weight:850;letter-spacing:.12em;text-transform:uppercase;margin-bottom:5px;">Lớp 11</div><h3>Những bước đầu tiên</h3><p>Sản phẩm cá nhân đầu tiên — nơi mình bắt đầu tự phát triển ý tưởng, quay và dựng video.</p></div><span class="phase-count">01 PROJECT</span></div><div class="project-grid"><article class="project-card reveal" id="project-16">
 <div class="project-player">
 <iframe allow="autoplay; fullscreen; picture-in-picture" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://drive.google.com/file/d/1t0QnElHmR0cXej250EmeNEohwzjCdr8b/preview" title="Sản phẩm video cá nhân – Lớp 11"></iframe>
@@ -732,8 +971,8 @@
 </div>
 </article><article class="project-card reveal" id="project-09">
 <div class="project-player">
-<iframe allow="autoplay; fullscreen; picture-in-picture" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://drive.google.com/file/d/1D-TI8I7R7-wcLbc4G-EWcqAHGVD9EK50/preview" title="Fight100 – Brand TVC"></iframe>
-<span class="player-badge">PROJECT / 09</span>
+<iframe allow="autoplay; fullscreen; picture-in-picture" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://drive.google.com/file/d/1D-TI8I7R7-wcLbc4G-EWcqAHGVD9EK50/preview" title="Fight100 Brand TVC — Director and Editor"></iframe>
+<span class="player-badge">PROJECT / 09 · SELECTED WORK</span>
 </div>
 <div class="project-content">
 <span class="project-category">TVC thương hiệu · Fight100</span>
@@ -829,7 +1068,7 @@
 </article></div></section><section class="project-phase" id="phase-05"><div class="phase-heading"><span class="phase-number">05</span><div><div class="phase-label" style="color:var(--accent);font-size:.68rem;font-weight:850;letter-spacing:.12em;text-transform:uppercase;margin-bottom:5px;">External Collaboration</div><h3>Dự án cộng tác cùng team sinh viên</h3><p>Các sản phẩm thực hiện khi cộng tác với nhóm sinh viên bên ngoài hoặc tham gia dựng theo booking.</p></div><span class="phase-count">02 PROJECTS</span></div><div class="project-grid"><article class="project-card reveal" id="project-15">
 <div class="project-player">
 <iframe allow="autoplay; fullscreen; picture-in-picture" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://drive.google.com/file/d/19Zutlfntu8kIJ2PAkVwCydG3Nhjhe5lx/preview" title="Dự án cộng tác cùng nhóm sinh viên"></iframe>
-<span class="player-badge">PROJECT / 15</span>
+<span class="player-badge">PROJECT / 15 · SELECTED WORK</span>
 </div>
 <div class="project-content">
 <span class="project-category">Dự án cộng tác · Sinh viên</span>
@@ -841,7 +1080,7 @@
 </article><article class="project-card reveal" id="project-06">
 <div class="project-player">
 <iframe allow="autoplay; fullscreen; picture-in-picture" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://drive.google.com/file/d/1QZztrZF4w5YinMs_k8STISezTX1uTwbA/preview" title="Dự án sinh viên – Dựng phim theo booking"></iframe>
-<span class="player-badge">PROJECT / 06</span>
+<span class="player-badge">PROJECT / 06 · SELECTED WORK</span>
 </div>
 <div class="project-content">
 <span class="project-category">Dự án cộng tác · Editing</span>
@@ -854,25 +1093,7 @@
 <div class="project-note"><span>✦</span><span><strong>Lưu ý khi xem video:</strong> Các video được nhúng từ Google Drive và có thể phát ngay trong trang. Hãy đặt quyền chia sẻ từng tệp thành “Anyone with the link – Viewer”. Nếu video không hiển thị, người xem có thể mở bằng liên kết Google Drive bên dưới từng dự án. Vai trò dự án được ghi theo thông tin bạn cung cấp.</span></div>
 </div>
 </section>
-<section class="section" id="experience">
-<div class="container">
-<div class="section-heading reveal">
-<div class="eyebrow">Brand collaboration</div>
-<h2>Trải nghiệm <span class="accent-text">thực tế.</span></h2>
-<p>Một trải nghiệm hợp tác thương hiệu nổi bật, nơi mình đảm nhận đồng thời vai trò đạo diễn và dựng phim cho sản phẩm TVC.</p>
-</div>
-<article class="experience-card reveal">
-<div class="experience-brand"><img src="./Fight100.png" alt="Logo thương hiệu Fight100" loading="lazy" /></div>
-<div class="experience-copy">
-<div class="project-category">TVC · Brand collaboration</div>
-<h3>Fight100 – Brand TVC</h3>
-<p>Trong dự án TVC hợp tác cùng thương hiệu Fight100, mình trực tiếp đảm nhận hai vị trí Director và Editor, tham gia định hình cách kể chuyện bằng hình ảnh và hoàn thiện sản phẩm hậu kỳ.</p>
-<div class="experience-tags"><span>Director</span><span>Editor</span><span>Brand TVC</span></div>
-<a class="btn btn-primary" href="#project-09" style="margin-top:22px">Phát TVC trong portfolio ↓</a>
-</div>
-</article>
-</div>
-</section>
+
 <section class="section" id="process">
 <div class="container">
 <div class="section-heading reveal">
@@ -894,7 +1115,7 @@
 <div class="eyebrow">Let's connect</div>
 <h2>Cùng tạo nên một sản phẩm <span class="accent-text">thật đáng nhớ.</span></h2>
 <p>Mình luôn sẵn sàng trao đổi về cơ hội thực tập, cộng tác hoặc tham gia các dự án quay dựng và sáng tạo nội dung.</p>
-<div class="hero-actions"><a class="btn btn-primary" href="mailto:hoangminhlong4906@gmail.com">Gửi email cho mình ↗</a></div>
+<div class="hero-actions contact-actions"><a class="btn btn-primary" href="mailto:hoangminhlong4906@gmail.com">Email liên hệ ↗</a><a class="btn btn-secondary" href="tel:+84368363795">Gọi điện ↗</a></div>
 </div>
 <div class="contact-details">
 <a class="contact-line" href="mailto:hoangminhlong4906@gmail.com"><small>Email</small><strong>hoangminhlong4906@gmail.com</strong></a>
@@ -907,7 +1128,7 @@
 </main>
 <footer>
 <div class="container footer-inner">
-<span><img class="footer-brand-logo" src="./LogoML.jpg" alt="" loading="lazy" />© <span id="year"></span> Hoàng Minh Long. All rights reserved.</span>
+<span><img alt="" class="footer-brand-logo" loading="lazy" src="./LogoML.jpg"/>© <span id="year"></span> Hoàng Minh Long. All rights reserved.</span>
 <span>Designed with focus on visual storytelling.</span>
 </div>
 </footer>
@@ -944,5 +1165,58 @@
 
     document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
   </script>
+
+<style id="calm-light-theme">
+:root {
+ --bg:#f3f5f2; --bg-soft:#e9eee9; --panel:#ffffff; --panel-strong:#f8faf8;
+ --line:#dce4dd; --text:#26332f; --muted:#687771; --accent:#287d70; --accent-2:#df8066;
+ color-scheme:light;
+}
+html { color-scheme:light; background:var(--bg); }
+body { color:var(--text); background:radial-gradient(ellipse at 8% 3%,rgba(40,125,112,.10),transparent 34rem),radial-gradient(ellipse at 92% 18%,rgba(223,128,102,.10),transparent 32rem),linear-gradient(180deg,#f7f8f5 0%,#eef3ef 48%,#f7f8f5 100%); }
+body::before { background:radial-gradient(circle at 25% 35%,rgba(40,125,112,.045),transparent 24%),radial-gradient(circle at 72% 60%,rgba(223,128,102,.045),transparent 25%); }
+.site-header { background:rgba(247,249,246,.88); border-bottom:1px solid #dfe6df; box-shadow:0 8px 26px rgba(35,58,48,.055); }
+.brand,.nav-links a:hover,.nav-links a.active { color:var(--text); }
+.nav-links { color:#66766f; } .nav-cta,.btn-secondary,.menu-toggle { color:var(--text)!important; background:#fff; border-color:#dce4dd; }
+.brand-logo { background:#fff; border:1px solid #e1e7e1; box-shadow:0 5px 18px rgba(35,58,48,.10); }
+.eyebrow { color:#287d70; } .accent-text,.hero h1 span { color:#287d70; }
+.availability { color:#52635c; background:rgba(255,255,255,.72); border-color:#dce4dd; }
+.availability-dot { background:#3a9b83; box-shadow:0 0 0 5px rgba(58,155,131,.12); }
+.hero-subtitle,.about-copy p,.section-heading p,.skill-card p,.workflow-item p,.experience-copy p,.contact-card p { color:#687771; }
+.hero-meta,.hero-meta strong { color:#52635c; }
+.btn-primary { color:#fff; background:linear-gradient(115deg,#287d70,#3b9b87); box-shadow:0 10px 24px rgba(40,125,112,.18); }
+.btn-primary:hover { background:linear-gradient(115deg,#216e63,#318b78); }
+.portrait-frame { border-color:#fff; box-shadow:0 24px 65px rgba(43,67,57,.16),0 0 0 1px #dce4dd; }
+.portrait-frame::after { background:linear-gradient(180deg,transparent 8%,rgba(24,39,34,.68) 100%); }
+.float-tag { color:#33433c; background:rgba(255,255,255,.96); border-color:#dce4dd; box-shadow:0 10px 26px rgba(43,67,57,.12); }
+.float-tag.one { color:#287d70; } .float-tag.two { color:#bd6d55; }
+.about-note,.detail,.skill-card { color:var(--text); background:rgba(255,255,255,.88); border-color:#dce4dd; box-shadow:0 10px 28px rgba(43,67,57,.055); }
+.about-note p,.about-copy p,.detail small { color:#687771; }
+.skills-section { background:linear-gradient(180deg,transparent,rgba(225,235,228,.65),transparent); }
+.skill-icon { color:#287d70; background:rgba(40,125,112,.10); } .skill-level { color:#287d70; }
+.project-card,.featured-work-card { color:var(--text); background:#fff; border-color:#dce4dd; box-shadow:0 10px 28px rgba(43,67,57,.06); }
+.project-card:hover,.featured-work-card:hover { border-color:rgba(40,125,112,.35); box-shadow:0 18px 38px rgba(43,67,57,.11); }
+.project-content h3,.featured-work-copy h3 { color:#26332f; } .project-content p,.featured-work-copy p { color:#687771; }
+.project-category { color:#287d70; } .project-role { color:#55776d; } .project-link,.featured-text-link { color:#287d70; }
+.project-player,.featured-project-player { background:#17221e; border-color:#dce4dd; }
+.player-badge,.featured-card-index { color:#fff; background:rgba(31,54,46,.82); border-color:rgba(255,255,255,.35); }
+.experience-card,.contact-card { border-color:rgba(40,125,112,.18); background:linear-gradient(112deg,rgba(40,125,112,.08),rgba(255,255,255,.95) 55%,rgba(223,128,102,.08)); box-shadow:0 16px 40px rgba(43,67,57,.06); }
+.experience-brand { border-color:#dce4dd; background:linear-gradient(145deg,#287d70,#4d9d8b); }
+.experience-tags span { color:#426c61; background:#f5faf6; border-color:#dce8df; }
+.fight100-feature { background:linear-gradient(125deg,#fff,#edf4ef); border-color:#d6e4dc; box-shadow:0 20px 55px rgba(43,67,57,.10); }
+.fight100-copy p,.fight100-hint { color:#687771; } .fight100-index { color:#718079; }
+.fight100-logo-wrap { border-color:#e1e7e1; box-shadow:0 6px 18px rgba(43,67,57,.07); }
+.fight100-player-label { color:#fff; background:rgba(31,54,46,.82); }
+.featured-intro p { color:#687771; }
+.phase-heading h3 { color:#26332f; } .phase-heading p { color:#687771; }
+.phase-count { color:#52635c; background:#fff; border-color:#dce4dd; }
+.project-note { color:#64736d; background:#fff; border-color:rgba(40,125,112,.25); } .project-note strong { color:#287d70; }
+.contact-line { color:#26332f; background:#fff; border-color:#dce4dd; box-shadow:0 6px 18px rgba(43,67,57,.05); }
+.contact-line small { color:#687771; } .contact-line strong { color:#26332f; }
+.footer-inner { border-top-color:#dce4dd; } footer { color:#77847e; }
+a:focus-visible,button:focus-visible { outline-color:#287d70; }
+@media (max-width:680px) { .nav-links { background:rgba(247,249,246,.98); border-bottom-color:#dce4dd; } }
+</style>
+
 </body>
 </html>
